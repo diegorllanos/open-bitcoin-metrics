@@ -6536,3 +6536,5 @@ date,series_id,value,unit,frequency,release_version
 2026-11-22,obm_spent_value_ge365_btc_daily,2300.82237035,BTC,daily,OBM v0.1.0
 2026-11-23,obm_spent_value_ge365_btc_daily,18003.74526270,BTC,daily,OBM v0.1.0
 2026-11-24,obm_spent_value_ge365_btc_daily,17290.86562283,BTC,daily,OBM v0.1.0
+2026-11-25,obm_spent_value_ge365_btc_daily,13997.49174977,BTC,daily,OBM v0.1.0
+2026-11-26,obm_spent_value_ge365_btc_daily,8361.80037214,BTC,daily,OBM v0.1.0

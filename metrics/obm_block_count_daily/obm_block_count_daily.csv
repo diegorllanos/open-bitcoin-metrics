@@ -6536,3 +6536,5 @@ date,series_id,value,unit,frequency,release_version
 2026-11-22,obm_block_count_daily,159,blocks,daily,OBM v0.1.0
 2026-11-23,obm_block_count_daily,168,blocks,daily,OBM v0.1.0
 2026-11-24,obm_block_count_daily,142,blocks,daily,OBM v0.1.0
+2026-11-25,obm_block_count_daily,160,blocks,daily,OBM v0.1.0
+2026-11-26,obm_block_count_daily,135,blocks,daily,OBM v0.1.0

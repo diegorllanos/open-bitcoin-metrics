@@ -6532,3 +6532,5 @@ date,series_id,value,unit,frequency,release_version
 2026-11-20,obm_cdd_per_supply_days_daily,0.972021895175,days,daily,OBM v0.1.0
 2026-11-21,obm_cdd_per_supply_days_daily,0.751424170844,days,daily,OBM v0.1.0
 2026-11-22,obm_cdd_per_supply_days_daily,0.211569530526,days,daily,OBM v0.1.0
+2026-11-23,obm_cdd_per_supply_days_daily,0.739342069128,days,daily,OBM v0.1.0
+2026-11-24,obm_cdd_per_supply_days_daily,0.876734602043,days,daily,OBM v0.1.0
