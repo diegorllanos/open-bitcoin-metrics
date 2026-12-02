@@ -6538,3 +6538,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-24,obm_issuance_btc_daily,443.75000000,BTC,daily,OBM v0.1.0
 2026-11-25,obm_issuance_btc_daily,500.00000000,BTC,daily,OBM v0.1.0
 2026-11-26,obm_issuance_btc_daily,421.87500000,BTC,daily,OBM v0.1.0
+2026-11-27,obm_issuance_btc_daily,428.12500000,BTC,daily,OBM v0.1.0

@@ -6538,3 +6538,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-24,obm_spent_value_ge155d_btc_daily,22812.00489306,BTC,daily,OBM v0.1.0
 2026-11-25,obm_spent_value_ge155d_btc_daily,32777.38433845,BTC,daily,OBM v0.1.0
 2026-11-26,obm_spent_value_ge155d_btc_daily,11677.78251679,BTC,daily,OBM v0.1.0
+2026-11-27,obm_spent_value_ge155d_btc_daily,21932.33655951,BTC,daily,OBM v0.1.0
