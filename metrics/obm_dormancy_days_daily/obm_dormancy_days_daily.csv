@@ -6539,3 +6539,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-25,obm_dormancy_days_daily,15.947635570621,days,daily,OBM v0.1.0
 2026-11-26,obm_dormancy_days_daily,12.376478937269,days,daily,OBM v0.1.0
 2026-11-27,obm_dormancy_days_daily,17.470403412012,days,daily,OBM v0.1.0
+2026-11-28,obm_dormancy_days_daily,40.464706206696,days,daily,OBM v0.1.0

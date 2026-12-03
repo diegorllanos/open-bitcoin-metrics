@@ -6537,3 +6537,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-25,obm_block_weight_wu_daily,622603833,WU,daily,OBM v0.1.0
 2026-11-26,obm_block_weight_wu_daily,529862800,WU,daily,OBM v0.1.0
 2026-11-27,obm_block_weight_wu_daily,527683169,WU,daily,OBM v0.1.0
+2026-11-28,obm_block_weight_wu_daily,519843983,WU,daily,OBM v0.1.0
