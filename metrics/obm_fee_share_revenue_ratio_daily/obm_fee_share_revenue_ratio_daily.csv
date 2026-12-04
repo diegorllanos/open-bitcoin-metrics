@@ -6540,3 +6540,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-26,obm_fee_share_revenue_ratio_daily,0.007593768443,ratio,daily,OBM v0.1.0
 2026-11-27,obm_fee_share_revenue_ratio_daily,0.008325542389,ratio,daily,OBM v0.1.0
 2026-11-28,obm_fee_share_revenue_ratio_daily,0.006415892672,ratio,daily,OBM v0.1.0
+2026-11-29,obm_fee_share_revenue_ratio_daily,0.007113106139,ratio,daily,OBM v0.1.0

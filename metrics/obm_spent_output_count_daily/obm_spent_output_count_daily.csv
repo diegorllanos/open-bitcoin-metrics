@@ -6540,3 +6540,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-26,obm_spent_output_count_daily,1110374,outputs,daily,OBM v0.1.0
 2026-11-27,obm_spent_output_count_daily,1078620,outputs,daily,OBM v0.1.0
 2026-11-28,obm_spent_output_count_daily,1115297,outputs,daily,OBM v0.1.0
+2026-11-29,obm_spent_output_count_daily,1070881,outputs,daily,OBM v0.1.0
