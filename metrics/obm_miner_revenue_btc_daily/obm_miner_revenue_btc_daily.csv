@@ -6542,3 +6542,4 @@ date,series_id,value,unit,frequency,release_version
 2026-11-28,obm_miner_revenue_btc_daily,415.16364539,BTC,daily,OBM v0.1.0
 2026-11-29,obm_miner_revenue_btc_daily,406.01301366,BTC,daily,OBM v0.1.0
 2026-11-30,obm_miner_revenue_btc_daily,400.14278851,BTC,daily,OBM v0.1.0
+2026-12-01,obm_miner_revenue_btc_daily,441.04821099,BTC,daily,OBM v0.1.0
