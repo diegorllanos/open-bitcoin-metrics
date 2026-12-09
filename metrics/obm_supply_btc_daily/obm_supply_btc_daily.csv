@@ -6545,3 +6545,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-01,obm_supply_btc_daily,20119958.54155096,BTC,daily,OBM v0.1.0
 2026-12-02,obm_supply_btc_daily,20120414.79155096,BTC,daily,OBM v0.1.0
 2026-12-03,obm_supply_btc_daily,20120836.66655096,BTC,daily,OBM v0.1.0
+2026-12-04,obm_supply_btc_daily,20121242.91655096,BTC,daily,OBM v0.1.0

@@ -6543,3 +6543,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-01,obm_liveliness_ratio_daily,0.631060712631,ratio,daily,OBM v0.1.0
 2026-12-02,obm_liveliness_ratio_daily,0.631264787768,ratio,daily,OBM v0.1.0
 2026-12-03,obm_liveliness_ratio_daily,0.632163439291,ratio,daily,OBM v0.1.0
+2026-12-04,obm_liveliness_ratio_daily,0.632952147293,ratio,daily,OBM v0.1.0
