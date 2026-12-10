@@ -6546,3 +6546,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-02,obm_fees_btc_daily,3.12747274,BTC,daily,OBM v0.1.0
 2026-12-03,obm_fees_btc_daily,7.15126862,BTC,daily,OBM v0.1.0
 2026-12-04,obm_fees_btc_daily,7.78899876,BTC,daily,OBM v0.1.0
+2026-12-05,obm_fees_btc_daily,10.46288160,BTC,daily,OBM v0.1.0
