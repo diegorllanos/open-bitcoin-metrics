@@ -6545,3 +6545,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-03,obm_utxo_eod_count_daily,162097590,outputs,daily,OBM v0.1.0
 2026-12-04,obm_utxo_eod_count_daily,162006612,outputs,daily,OBM v0.1.0
 2026-12-05,obm_utxo_eod_count_daily,161916216,outputs,daily,OBM v0.1.0
+2026-12-06,obm_utxo_eod_count_daily,161762596,outputs,daily,OBM v0.1.0
