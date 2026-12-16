@@ -6550,3 +6550,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-08,obm_cdd_btcxdays_daily,56765909.77618333,BTC-days,daily,OBM v0.1.0
 2026-12-09,obm_cdd_btcxdays_daily,37826366.09728227,BTC-days,daily,OBM v0.1.0
 2026-12-10,obm_cdd_btcxdays_daily,236928032.57486415,BTC-days,daily,OBM v0.1.0
+2026-12-11,obm_cdd_btcxdays_daily,37613185.67171301,BTC-days,daily,OBM v0.1.0
