@@ -6555,3 +6555,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-11,obm_issuance_btc_daily,359.37500000,BTC,daily,OBM v0.1.0
 2026-12-12,obm_issuance_btc_daily,484.37500000,BTC,daily,OBM v0.1.0
 2026-12-13,obm_issuance_btc_daily,525.00000000,BTC,daily,OBM v0.1.0
+2026-12-14,obm_issuance_btc_daily,453.12500000,BTC,daily,OBM v0.1.0
