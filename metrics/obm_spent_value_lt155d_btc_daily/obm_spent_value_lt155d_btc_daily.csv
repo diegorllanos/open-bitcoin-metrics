@@ -6557,3 +6557,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-13,obm_spent_value_lt155d_btc_daily,510056.02529999,BTC,daily,OBM v0.1.0
 2026-12-14,obm_spent_value_lt155d_btc_daily,945585.43995402,BTC,daily,OBM v0.1.0
 2026-12-15,obm_spent_value_lt155d_btc_daily,1473347.99747685,BTC,daily,OBM v0.1.0
+2026-12-16,obm_spent_value_lt155d_btc_daily,1146961.39654661,BTC,daily,OBM v0.1.0
