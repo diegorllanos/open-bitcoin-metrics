@@ -6559,3 +6559,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-17,obm_est7d_hashrate_ehs_daily,958.574889002653,EH/s,daily,OBM v0.1.0
 2026-12-18,obm_est7d_hashrate_ehs_daily,956.161143429488,EH/s,daily,OBM v0.1.0
 2026-12-19,obm_est7d_hashrate_ehs_daily,928.500259605306,EH/s,daily,OBM v0.1.0
+2026-12-20,obm_est7d_hashrate_ehs_daily,897.971858041794,EH/s,daily,OBM v0.1.0
