@@ -6560,3 +6560,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-18,obm_raw_output_value_btc_daily,1043657.95534550,BTC,daily,OBM v0.1.0
 2026-12-19,obm_raw_output_value_btc_daily,536856.38695739,BTC,daily,OBM v0.1.0
 2026-12-20,obm_raw_output_value_btc_daily,684770.29415604,BTC,daily,OBM v0.1.0
+2026-12-21,obm_raw_output_value_btc_daily,853671.34660900,BTC,daily,OBM v0.1.0

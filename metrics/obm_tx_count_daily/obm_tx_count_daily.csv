@@ -6562,3 +6562,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-18,obm_tx_count_daily,280963,transactions,daily,OBM v0.1.0
 2026-12-19,obm_tx_count_daily,537238,transactions,daily,OBM v0.1.0
 2026-12-20,obm_tx_count_daily,664665,transactions,daily,OBM v0.1.0
+2026-12-21,obm_tx_count_daily,570439,transactions,daily,OBM v0.1.0
