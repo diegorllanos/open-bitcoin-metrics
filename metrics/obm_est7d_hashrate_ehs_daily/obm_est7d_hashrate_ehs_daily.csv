@@ -6563,3 +6563,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-21,obm_est7d_hashrate_ehs_daily,871.610505283199,EH/s,daily,OBM v0.1.0
 2026-12-22,obm_est7d_hashrate_ehs_daily,867.863844198046,EH/s,daily,OBM v0.1.0
 2026-12-23,obm_est7d_hashrate_ehs_daily,844.291730914798,EH/s,daily,OBM v0.1.0
+2026-12-24,obm_est7d_hashrate_ehs_daily,847.255239154999,EH/s,daily,OBM v0.1.0
