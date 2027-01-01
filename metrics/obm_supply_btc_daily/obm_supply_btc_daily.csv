@@ -6568,3 +6568,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-24,obm_supply_btc_daily,20129621.04155096,BTC,daily,OBM v0.1.0
 2026-12-25,obm_supply_btc_daily,20130011.66655096,BTC,daily,OBM v0.1.0
 2026-12-26,obm_supply_btc_daily,20130461.66655096,BTC,daily,OBM v0.1.0
+2026-12-27,obm_supply_btc_daily,20130933.54155096,BTC,daily,OBM v0.1.0
