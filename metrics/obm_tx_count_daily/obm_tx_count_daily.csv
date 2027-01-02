@@ -6569,3 +6569,4 @@ date,series_id,value,unit,frequency,release_version
 2026-12-25,obm_tx_count_daily,645741,transactions,daily,OBM v0.1.0
 2026-12-26,obm_tx_count_daily,806724,transactions,daily,OBM v0.1.0
 2026-12-27,obm_tx_count_daily,886227,transactions,daily,OBM v0.1.0
+2026-12-28,obm_tx_count_daily,1005818,transactions,daily,OBM v0.1.0
